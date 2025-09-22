@@ -1,0 +1,1 @@
+PRESHAREDKEY_AUTH = b"Here lies some data pre-shared between Alice and Bob..."

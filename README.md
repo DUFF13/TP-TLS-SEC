@@ -6,6 +6,13 @@
 `source /path/to/new/virtual/environment/bin/activate`
 3) Installez le paquet [pycryptodome](https://pycryptodome.readthedocs.io/) avec la commande `pip install pycryptodome`
 
+## Consignes générales
+Quand votre nom est donné dans un challenge, donnez votre nom sans accent, avec les potentiels espaces et tirets.
+
+Par exemple, "De Tôtô" devient "De Toto".
+
+La casse importe peu, elle est gérée par le script python.
+
 ## Exercice 1 (sqrt)
 0) Générez le challenge avec `python gen_chall.py`.
 1) Résoudre le challenge pour récupérer le flag sans utiliser les fichiers `primes` et `secret.py`.
@@ -30,6 +37,6 @@ stdin.flush()            # Flush stdin. Penser à finir la ligne précédemment 
 
 ## Exercice 4 (Meet-In-The-Middle)
 1) Pour quelle raison le DES et Triple-DES ont été utilisés mais pas le Double-DES ?
-2) Lire le procéder de génération du challenge. On remarquera que d'excessivement courtes clefs sont utilisées. Là où cette réutilisation paraît absurde dans notre cas, il est intéressant de noter que l'entropie est coûteuse pour le matériel. Des cryptosystèmes ont alors pour but de minimiser l'entropie nécessaire pour leur bonne sécurité. Une réutilisation de l'entropie peut aussi être faite, bien que parfois dangereuse.
-3) Donner la complexité d'une attaque par brute-force classique et la complexité d'une attaque par brute-force avec le compromis temps/mémoire du Meet-In-The-Middle. 
-3) Récupérer avec un script l'ensemble des clefs possibles pour le challenge donné.
+2) Lire le procéder de génération du challenge (`gen_chall.py`). On remarquera que des clefs particulièrement courtes sont utilisées. Là où cette réutilisation paraît absurde dans notre cas, il est intéressant de noter que l'entropie est coûteuse pour le matériel. Des cryptosystèmes ont alors pour but de minimiser l'entropie nécessaire pour leur bonne sécurité. Une réutilisation de l'entropie peut aussi être faite, bien que parfois dangereuse.
+3) Donner la complexité d'une attaque par brute-force classique et la complexité d'une attaque par brute-force avec le compromis temps/mémoire du Meet-In-The-Middle.
+4) Après avoir générer le challenge avec `python gen_chall.py`, récupérez à l'aide d'un script l'ensemble des clefs possibles pour le challenge donné.

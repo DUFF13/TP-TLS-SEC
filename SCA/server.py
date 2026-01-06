@@ -6,7 +6,7 @@ def eq(s1, s2):
     for (el1, el2) in zip(s1, s2):
         if el1 != el2:
             return False
-        sleep(0.001)
+        sleep(0.01)
     return len(s1) == len(s2)
 
 class Challenge():
